@@ -1,0 +1,17 @@
+[project]
+name = "group3-metrocare-analysis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Christian EL Khoury", email = "christian1.elkhoury@edu.em-lyon.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+group3-metrocare-analysis = "group3_metrocare_analysis:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"

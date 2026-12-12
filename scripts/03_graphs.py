@@ -37,7 +37,7 @@ def make_graphs(df: pd.DataFrame, output_dir: Path) -> list[Path]:
     output_dir.mkdir(parents=True, exist_ok=True)
     return [
         save_bar_chart(
-            df["gender"].value_counts(),
+            df["patient_gender"].value_counts(),
             "Number of Visits per gender",
             output_dir / "patients_per_gender.png",
         ),

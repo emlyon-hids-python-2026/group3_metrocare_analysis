@@ -64,7 +64,7 @@ uv run scripts/03_graphs.py
 |---|---|---|
 | `01_consolidation.py` | Combines the 3 files into one table | `data/hospital_consolidated.xlsx` |
 | `02_analysis.py` | Answers the technical and business questions | `data/hospital_analysis.xlsx` |
-| `03_graphs.py` | Draws the graphs | PNG files in `data/graphs/` |
+| `03_graphs.py` | Draws the 2 graphs | PNG files in `data/graphs/` and a "Graphs" sheet in `data/hospital_analysis.xlsx` |
 
 ## The pipeline
 
@@ -114,5 +114,5 @@ group3_metrocare_analysis/
 Group 3:
 
 - Christian EL Khoury: project setup, consolidation, web app and README
-- Hemza Hammouche: technical and business analysis
+- Hemza Hammouche: technical and business analysis, and project presentation
 - Samuel Kant: graphs
